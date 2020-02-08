@@ -1,3 +1,9 @@
 Welcome to the Drunken Octopus Wiki!
 
 This is a page for sharing ideas and knowledge about using Drunken Octopus Marlin!
+
+* [[Einsy|Notes about upgrading to an EinsyRambo]]
+* [[Archim|Notes about upgrading to an Archim 2.0]]
+* [[BLTouch|Notes about adding a BLTouch]]
+* [[RunoutSensor|Notes about adding a filament runout sensor]]
+* [[TouchScreen|Notes about adding a touch screen]]
