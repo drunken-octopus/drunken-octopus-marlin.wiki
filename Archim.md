@@ -4,5 +4,6 @@ I put together a guide that I am refining as I get feedback from others that doc
 
 ### Special Note when Using Drunken Octopus
 
-If using _Drunken Octopus firmware_, please connect the bed washers to pin 20 (SERVO0_PIN), rather than pin 19.
+If using _Drunken Octopus_ firmware, please connect the bed washers to pin 20 (SERVO0_PIN), rather than pin 19, as shown by the red wire below (the black wire leads to the toolhead):
 
+[[images/archim2.0_gpio.jpg]]
