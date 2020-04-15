@@ -1,0 +1,23 @@
+### How to Flash Archim 2.0 Firmware:
+
+For flashing firmware, it is recommended to use [BOSSA](https://www.shumatech.com/web/products/bossa). From the main UI, you should check the "Erase all" and "Boot to Flash" when uploading firmware:
+
+[[images/bossa.jpg]]
+
+To prepare the board for accepting firmware, hold down the "Erase" button on the board while pressing the "Reset" button (or power cycling the board); release the "Erase" button after a few second.
+
+Windows users will find it helpful to open the Windows Device Manager during flashing. This will help you determine what state the board is in and whether it is ready to be flashed. Expand the section called "Ports (COM & LPT)" and look for the following:
+
+- If you see "3D Printer powered by RAMBo", the printer is online, but is not ready to accept firmware.
+- If you see "Bossa Program Port" as one of the entries, it means the board is ready to accept firmware.
+
+
+[[images/device_manager.png]]
+
+### Troubleshooting
+
+If you are having problems flashing firmware, try this:
+
+- From the Windows Device Manager, select "View -> Show Hidden Devices".
+- Under the "Ports (COM & LPT)", right click on COM entries and select "Uninstall Device". Check the "Delete the driver software for this device"
+- Reboot your computer.
