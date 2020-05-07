@@ -3,14 +3,17 @@
 I put together a guide that I am refining as I get feedback from others that documents the steps and considerations I took while converting the stock Lulzbot TAZ6 with RAMBo 1.3L to the Archim2 controller board. With more people using this configuration, the development curve should accelerate!
 [Lulzbot TAZ6 Archim2 Conversion - Github](https://github.com/radensb/TAZ6-Archim2-Conversion)
 
-## Errata: Bed Washers Pin when using Drunken Octopus
-
-If using _Drunken Octopus_ firmware, please connect the bed washers to pin 20 (SERVO0_PIN). This may be different than what is indicated in the guide. It should look like the red wire on JP20 in this photo (the black wire leads to the toolhead):
-
-[[images/archim2.0_gpio.jpg]]
-
 ## Possible issues you may encounter:
 
 - The Archim is a lot more finicky when it comes to flashing. I have instructions [here](https://github.com/marciot/drunken-octopus-marlin/wiki/How-to-Flash-Archim-Firmware)
-- The drivers on the Archim 2.0 can easily overheat. If you see skipped steps on Z (leading to foreshortening of prints) or your extruder motor stops working during a print, suspect an overheating driver.
-- You may also experiment with [wiring your Z motors in series](https://www.instructables.com/id/Wiring-Your-Z-Stepper-Motors-in-Series).
+- The drivers on the Archim 2.0 can easily overheat. Overheating drivers may cause:
+  - Skipped steps on Z and foreshortening of prints
+  - The extruder motor may stop during a print
+- The default firmware settings in Drunken Octopus are taken from the TAZ Pro and have *not* been validated for a TAZ 6 or Workhorse, therefore they may not be optimal. I suggest experimenting with the following commands:
+  - [M906 TMC Motor Current](https://marlinfw.org/docs/gcode/M906.html)
+  - [M569 Set TMC stepping mode](https://marlinfw.org/docs/gcode/M569.html)
+  - [M119 TMC OT Pre-Warn Condition](https://marlinfw.org/docs/gcode/M911.html)
+  - [M912 Clear TMC OT Pre-Warn](https://marlinfw.org/docs/gcode/M912.html)
+  - [M122 TMC Debugging](https://marlinfw.org/docs/gcode/M122.html)
+- If you find better settings, please let me know about them and I can add them to drunken octopus.
+- Another thing to try is to [wire your Z motors in series](https://www.instructables.com/id/Wiring-Your-Z-Stepper-Motors-in-Series). This may put less load on the Trinamic drivers.
