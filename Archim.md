@@ -9,7 +9,7 @@ I put together a guide that I am refining as I get feedback from others that doc
 - The drivers on the Archim 2.0 can easily overheat. Overheating drivers may cause:
   - Skipped steps on Z and foreshortening of prints
   - The extruder motor may stop during a print
-- The default firmware settings in Drunken Octopus are taken from the TAZ Pro and have *not* been validated for a TAZ 6 or Workhorse, therefore they may not be optimal. I suggest experimenting with the following commands:
+- The default firmware settings in Drunken Octopus are taken from the TAZ Pro and have *not* been validated for a TAZ 6 or Workhorse (because I don't own these printers), therefore they may not be optimal. I suggest experimenting with the following commands:
   - [M906 TMC Motor Current](https://marlinfw.org/docs/gcode/M906.html)
   - [M569 Set TMC stepping mode](https://marlinfw.org/docs/gcode/M569.html)
   - [M119 TMC OT Pre-Warn Condition](https://marlinfw.org/docs/gcode/M911.html)
