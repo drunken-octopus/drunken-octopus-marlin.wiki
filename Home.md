@@ -3,7 +3,7 @@
 This is a page for sharing ideas and knowledge about using Drunken Octopus Marlin!
 
 - [Frequently Asked Questions (Start Here)](FAQ)
-- [Notes about upgrading to an Einsy Retro](EinsyRetro)
+- [Notes about upgrading to an Einsy Retro](Einsy-Retro)
 - [Notes about upgrading to an Archim 2.0](Archim)
   - [Troubleshooting the Archim](Archim-2.0-Troubleshooting)
   - [How to load firmware on an Archim](How-to-Flash-Archim-Firmware)
