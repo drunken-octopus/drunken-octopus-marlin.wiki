@@ -7,3 +7,4 @@ I put together a guide that I am refining as I get feedback from others that doc
 
 - [Archim 2.0 Troubleshooting](Archim-2.0-Troubleshooting)
 - [How to Flash the Archim](How-to-Flash-Archim-Firmware)
+- [Archim Pinouts](Archim-Pinouts)
