@@ -8,5 +8,4 @@ This is a page for sharing ideas and knowledge about using Drunken Octopus Marli
   - [Troubleshooting the Archim](Archim-2.0-Troubleshooting)
   - [How to load firmware on an Archim](How-to-Flash-Archim-Firmware)
 - [Notes about adding a BLTouch](BLTouch)
-- [Notes about adding a filament runout sensor](RunoutSensor) 
-- [Notes about adding a touch screen](TouchScreen)
+- [Notes about adding a filament runout sensor](Filament-Runout-Sensor) 
