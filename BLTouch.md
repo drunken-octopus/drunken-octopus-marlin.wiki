@@ -6,13 +6,11 @@ There are special builds of *Drunken Octopus* for printers that have been upgrad
 
 The following are mounting options recommended by *Drunken Octopus* users:
 
-Printer   | Notes | Link
-----------|-------|------------------------------------------
-TAZ 4     |       | https://www.thingiverse.com/thing:4558988
-TAZ 6     |       | https://www.thingiverse.com/thing:3512979
-TAZ Pro   |   1   | https://github.com/SynDaverCO/syndaver-axi/blob/master/Mechanical/Printed_parts/x_carriage/
-
-1. Requires downgrade of printer to single extruder.
+Printer   | Link                                 | Notes
+----------|--------------------------------------|-------
+TAZ 4     | [Replacement X Carriage for TAZ 4]   |
+TAZ 6     | [Replacement X Carriage for TAZ 6]   |
+TAZ Pro   | [Replacement X Carriage for TAZ Pro] | Requires downgrade of TAZ Pro to single extruder.
 
 # After the Upgrade:
 
@@ -44,7 +42,7 @@ G29 P3          ; Fill un-probed areas with reasonable values - may need to be r
 ```
 ### Three-Point Probe at the Start of Each Print
 
-As an alternative, you can run the full probe sequence weekly to determine the *bed mesh* and have your start GCODE run an abbreviated three-point probe to determine the *bed tilt*. To do a full manual probe:
+As an alternative, you can run the full probe sequence manually to determine the *bed mesh* and have your start GCODE run an abbreviated three-point probe to determine the *bed tilt*. To do a full probe:
 
 ```
 ; Run these commands from the console
@@ -53,7 +51,7 @@ G29 P3          ; Fill un-probed areas with reasonable values - may need to be r
 G29 S1          ; Save to slot 1
 ```
 
-To measure the bed tilt at the start of the print:
+To load stored mesh and measure the bed tilt at the start of the print:
 
 ```
 G29 L1        ; Load the mesh stored in slot 1 (from G29 S1)
@@ -62,9 +60,28 @@ G29 J         ; No size specified on the J option tells G29 to probe the specifi
 
 ## What if my probe cannot reach all the points?
 
-If Marlin isn't probing all the points, you may need to adjust the BLTouch offset. If you cannot get all the points to probe, you may need to manually calibrate certain points as documented in [Unified Bed Leveling].
+If Marlin isn't probing all the points, you may need to:
+- Adjust the BLTouch offset
+- Reposition your BLTouch
+- Increase the travel on an axis.
 
+You may also choose to manually calibrate the missing points as documented in [Unified Bed Leveling] and then save your mesh.
+
+More advanced users can recompile the firmware and experiment with changing the following parameters to fine tune the probing area:
+
+* `MIN_PROBE_EDGE`
+* `MIN_PROBE_EDGE_LEFT`
+* `MIN_PROBE_EDGE_RIGHT`
+* `MIN_PROBE_EDGE_FRONT`
+* `MIN_PROBE_EDGE_BACK`
+* `GRID_MAX_POINTS_X`
+* `GRID_MAX_POINTS_Y`
+
+If you find settings that work well, please let me know and I might make them defaults in *Drunken Octopus*.
 
 [Unified Bed Leveling]: https://marlinfw.org/docs/features/unified_bed_leveling.html
 [G29]: https://marlinfw.org/docs/gcode/G029-ubl.html
 [M851]: https://marlinfw.org/docs/gcode/M851.html
+[Replacement X Carriage for TAZ 4]: https://www.thingiverse.com/thing:4558988
+[Replacement X Carriage for TAZ 6]:https://www.thingiverse.com/thing:3512979
+[Replacement X Carriage for TAZ Pro]:https://github.com/SynDaverCO/syndaver-axi/blob/master/Mechanical/Printed_parts/x_carriage
