@@ -12,4 +12,7 @@
 | SERVO0_PIN             | PB12  | 20          | J20 Pin 20 | Bed Washers or BLTouch Servo |
 | SERVO1_PIN             | PB13  | 21          | J20 Pin 19 | Unused                       |
 
+For a pictorial representation of these pin assignments, please refer to the [Drunken Octopus Wiring Guide]
+
 [logo]: https://github.com/marciot/drunken-octopus-marlin/raw/master/images/drunk-octopus-lcd-2.bmp "Drunken Octopus Logo"
+[Drunken Octopus Wiring Guide]: https://www.marciot.com/drunken-octopus-marlin/pinouts
