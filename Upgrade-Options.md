@@ -1,6 +1,6 @@
 ![alt text][logo]
 
-This is a list of possible upgrades supported by **Drunken Octopus** firmware.
+This is a list of possible upgrades supported by **Drunken Octopus** firmware. These configurations have not necessarily been tested. YMMV.
 
 TAZ 4/5/6/Workhorse
 ===================
