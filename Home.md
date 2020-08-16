@@ -3,7 +3,6 @@
 This is a page for sharing ideas and knowledge about using Drunken Octopus Marlin!
 
 - [Frequently Asked Questions (Start Here)](FAQ)
-- [Upgrade Options Enabled by Drunken Octopus](Upgrade-Options)
 - [Drunken Octopus Board Wiring Guide]
 - [Notes about upgrading to an Einsy Retro](Einsy-Retro)
 - [Notes about upgrading to an Archim 2.0](Archim)
