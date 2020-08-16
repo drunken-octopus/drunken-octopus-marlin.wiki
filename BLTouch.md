@@ -10,7 +10,6 @@ Printer   | Link                                 | Notes
 ----------|--------------------------------------|-------
 TAZ 4     | [Replacement X Carriage for TAZ 4]   |
 TAZ 6     | [Replacement X Carriage for TAZ 6]   |
-TAZ Pro   | [Replacement X Carriage for TAZ Pro] | Requires downgrade of TAZ Pro to single extruder.
 
 ## Electrical Modifications:
 
