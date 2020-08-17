@@ -4,7 +4,7 @@
 
 If you are savvy with electrical and mechanical things, *Drunken Octopus* will give you the software to match any hardware upgrades you make to your printer.
 
-Many of the following combinations of electronics and toolheads have been tried either at LulzBot R&D or by LulzBot employees on their own printers, so any of these choices are within the realm of the possible!
+Many of the following combinations of electronics and toolheads have been tried either at AlephObjects R&D or by AlephObjects employees on their own printers, so any of these choices are within the realm of the possible!
 
 Printer Chassis and Electronics (your pick!)                                  | Toolhead (your pick!)
 ------------------------------------------------------------------------------|---------------------------
