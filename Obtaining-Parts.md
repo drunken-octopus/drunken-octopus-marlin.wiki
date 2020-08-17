@@ -2,7 +2,7 @@
 
 ## Where can I find parts to upgrade my printer?
 
-Einsy Retro and Archim 2.0 boards are available from [ultimachine]. Although I believe ultimachine was manufacturing all boards for LulzBot, I do not know whether they have any remaining stock to sell. If you want to make your own, here are the open-source files for the PCBs:
+Einsy Retro and Archim 2.0 boards are available from [ultimachine]. Although I believe ultimachine was manufacturing all boards for AlephObjects, I do not know whether they have any remaining stock to sell. If you want to make your own, here are the open-source files for the PCBs:
 
 Source Files for PCB design                                 | Component
 ------------------------------------------------------------|-------------------------
