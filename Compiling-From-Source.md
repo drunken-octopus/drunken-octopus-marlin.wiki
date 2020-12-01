@@ -21,6 +21,14 @@ cd marlin
 
 Once this process is complete (it may take several hours), the firmware files will be in the `build` directory of your Documents folder.
 
+If you only wish to use a specific printer and toolhead, you may select the desired one from the command line, for example:
+
+```
+./build-firmware.sh Oliveoil_TAZ6 Angelfish_Aerostruder
+```
+
+The names of the various choices are printed when running `build-configs.sh` (the last two elements of the path).
+
 **Arduino IDE:** In order to use the Arduino IDE, you will need download and extract the zip file from the [GitHub repo].
 
 The, go into the unpacked folder and replace the "Configuration.h" and "Configuration_adv.h" files in the "Marlin" subdirectory with one of the example configuration files from "config/examples/AlephObjects". *Drunken Octopus* will only include the configuration files for the standard printers and toolheads.
