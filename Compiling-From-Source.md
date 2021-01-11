@@ -13,7 +13,7 @@ sudo apt-get install gcc-avr avr-libc
 sudo apt-get install gcc-arm-none-eabi
 sudo ln -s "/mnt/c/Users/YOUR_WINDOWS_USER_DIR/Documents" Documents
 cd Documents
-git clone https://github.com/marciot/drunken-octopus-marlin.git marlin
+git clone https://github.com/drunken-octopus/drunken-octopus-marlin.git marlin
 cd marlin
 ./build-configs.sh
 ./build-firmware.sh
