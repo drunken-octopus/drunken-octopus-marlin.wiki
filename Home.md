@@ -9,4 +9,4 @@ This is a page for sharing ideas and knowledge about using Drunken Octopus Marli
   - [Troubleshooting the Archim](Archim-2.0-Troubleshooting)
   - [How to load firmware on an Archim](How-to-Flash-Archim-Firmware)
 
-[Drunken Octopus Board Wiring Guide]: https://www.marciot.com/drunken-octopus-marlin/pinouts
+[Drunken Octopus Board Wiring Guide]: https://www.drunkenoctop.us/drunken-octopus-marlin/pinouts/
