@@ -14,5 +14,5 @@
 
 For a pictorial representation of these pin assignments, please refer to the [Drunken Octopus Wiring Guide]
 
-[logo]: https://github.com/marciot/drunken-octopus-marlin/raw/master/images/drunk-octopus-lcd-2.bmp "Drunken Octopus Logo"
-[Drunken Octopus Wiring Guide]: https://www.marciot.com/drunken-octopus-marlin/pinouts
+[logo]: https://github.com/drunken-octopus/drunken-octopus-marlin/raw/master/images/drunk-octopus-lcd-2.bmp "Drunken Octopus Logo"
+[Drunken Octopus Wiring Guide]: https://www.drunkenoctop.us/drunken-octopus-marlin/pinouts/
