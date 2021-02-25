@@ -1,3 +1,11 @@
+### NEW: Use the Drunken Octopus Flashing Tool
+
+The new way to flash firmware is using the new Drunken Octopus Flashing Tool:
+
+http://www.drunkenoctop.us/drunken-octopus-downloader/
+
+The rest of the information on this page is no longer needed, but is kept for reference.
+
 ### How to Flash Archim 2.0 Firmware:
 
 To prepare the board for accepting firmware, hold down the "Erase" button on the board while pressing the "Reset" button (or power cycling the board); release the "Erase" button after a few second.
