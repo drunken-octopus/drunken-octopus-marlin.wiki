@@ -38,8 +38,9 @@ Open the "Marlin.ino" file from the "Marlin" subdirectory in the Arduino IDE.
 Choose "Preferences" from the "File" menu and add "https://raw.githubusercontent.com/ultimachine/ArduinoAddons/master/package_ultimachine_index.json" to the "Additional Boards Manager URLs".
 
 In the "Boards Manager":
-    - For TAZ Pro: Search for "Archim" and install "Archim by UltiMachine"
-    - For all others: Search for "RAMBo" and install "RepRap Arduino-compatible Mother Board (RAMBo) by UltiMachine"
+
+- For TAZ Pro: Search for "Archim" and install "Archim by UltiMachine"
+- For all others: Search for "RAMBo" and install "RepRap Arduino-compatible Mother Board (RAMBo) by UltiMachine"
 
 Choose the board corresponding to your printer from the "Board" submenu menu of the "Tools" menu. For a TAZ Pro, select "Archim"; for all others, select "RAMBo"
 
