@@ -43,6 +43,8 @@ In the "Boards Manager":
 
 Choose the board corresponding to your printer from the "Board" submenu menu of the "Tools" menu. For a TAZ Pro, select "Archim"; for all others, select "RAMBo"
 
+Lastly, you will need to copy the contents from "ArduinoAddons/arduino-1.8.5/libraries" into your Arduino IDE "libraries" directory which is in the location specified by "Sketchbook location:" in the Arduino IDE.
+
 To compile and upload the firmware to your printer, select "Upload" from the "Sketch" menu.
 
 [logo]: https://github.com/marciot/drunken-octopus-marlin/raw/master/images/drunk-octopus-lcd-2.bmp "Drunken Octopus Logo"
